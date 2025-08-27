@@ -1,0 +1,7 @@
+# Open Web UI Environment Variables for CRAG Integration
+# Copy these to your Open Web UI configuration
+
+OPENAI_API_BASE=http://localhost:8002/v1
+OPENAI_API_KEY=crag-api-key-12345
+WEBUI_SECRET_KEY=crag-secret-key-12345
+DEFAULT_MODELS=crag-gpt-4,crag-gpt-3.5-turbo

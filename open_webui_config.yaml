@@ -1,0 +1,41 @@
+# Open Web UI Configuration for CRAG Integration
+# Place this file in your Open Web UI config directory
+
+# CRAG OpenAI-Compatible API Configuration
+openai_api_base: "http://localhost:8002/v1"
+openai_api_key: "crag-api-key-12345"  # Any dummy key works for local API
+
+# Model Configuration
+models:
+  - name: "CRAG GPT-4"
+    id: "crag-gpt-4"
+    context_length: 8192
+    api_base: "http://localhost:8002/v1"
+    api_key: "crag-api-key-12345"
+    model_type: "chat"
+    
+  - name: "CRAG GPT-3.5 Turbo"
+    id: "crag-gpt-3.5-turbo"
+    context_length: 4096
+    api_base: "http://localhost:8002/v1"
+    api_key: "crag-api-key-12345"
+    model_type: "chat"
+
+# Embedding Model Configuration
+embedding_models:
+  - name: "CRAG Text Embedding"
+    id: "crag-text-upload-ada-002"
+    api_base: "http://localhost:8002/v1"
+    api_key: "crag-api-key-12345"
+    model_type: "embedding"
+
+# System Settings
+system_name: "CRAG System"
+system_message: "You are a helpful AI assistant powered by the CRAG (Contextual Retrieval Augmented Generation) system. You can access and search through uploaded documents to provide accurate, context-aware answers."
+
+# Features
+features:
+  rag_enabled: true
+  document_upload: true
+  vector_search: true
+  similarity_scoring: true

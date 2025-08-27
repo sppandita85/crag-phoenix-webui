@@ -1,0 +1,31 @@
+# Core CRAG System Dependencies
+fastapi>=0.100.0
+uvicorn>=0.20.0
+pydantic>=2.0.0
+
+# Document Processing
+docling>=2.40.0
+docling-core>=2.40.0
+docling-parse>=4.0.0
+
+# Vector Database
+asyncpg>=0.28.0
+psycopg2-binary>=2.9.0
+
+# LLM and Embeddings
+llama-index>=0.9.0
+llama-index-core>=0.9.0
+llama-index-embeddings-huggingface>=0.1.0
+llama-index-vector-stores-postgres>=0.1.0
+
+# CRAG Evaluation
+ragas>=0.0.20
+
+# Utilities
+python-multipart>=0.0.5
+python-dotenv>=1.0.0
+requests>=2.28.0
+
+# Development and Testing
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
